@@ -1,20 +1,30 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🎁 Regalista
 
-# Run and deploy your AI Studio app
+**El regalo en grupo, sin caos de WhatsApp.** Nadie se descarga otra app para apuntar cumpleaños: Regalista funciona con **un enlace**. Creas el evento, lo compartes en el grupo y cada uno entra sin registro a poner su parte del bote, votar la idea y marcar quién lo compra para que no se repita.
 
-This contains everything you need to run your app locally.
+## Qué hace
 
-View your app in AI Studio: https://ai.studio/apps/drive/1z2H0NY07ZOBfTaq6-T-jkNtZeUwdCUrF
+- 🎂 **Crear un cumpleaños** con fecha, objetivo de bote y pistas de gustos.
+- 📲 **Compartir por enlace**: el evento viaja codificado en la propia URL (Web Share o copiar enlace), sin cuentas ni servidor.
+- 💸 **Bote en grupo** con barra de progreso y aportaciones de 5/10/15/20 €.
+- ❤️ **Ideas de regalo con votos**, precio y aviso de si cabe en el bote.
+- 🛒 **«Lo compro yo»** para que nadie repita regalo, y marca de comprado.
+- 📋 **Resumen listo para pegar** en el grupo de WhatsApp.
+- 🎅 **Amigo invisible** en 10 segundos, con revelado secreto por persona.
+- 💾 Persistencia en `localStorage`; demo con datos de ejemplo.
 
-## Run Locally
+> **Demo:** no hay pagos reales ni registro. Todo vive en el navegador y en el enlace compartido.
 
-**Prerequisites:**  Node.js
+## Desarrollo
 
+```bash
+npm install
+npm run dev     # http://localhost:3000
+npm run build   # chequeo TS + build en dist/
+```
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Publicable en GitHub Pages tal cual (`base: './'`): https://atuch17.github.io/Regalista/
+
+## Idea de negocio (nota)
+
+Como agenda de cumpleaños pierde contra el calendario del móvil. Como coordinador de regalos en grupo por enlace resuelve lo que el WhatsApp no resuelve. Monetización plausible: afiliación al comprar el regalo, no suscripción.
